@@ -1,0 +1,299 @@
+body {
+	font-family: 'Open Sans', sans-serif;
+	color: #201b2d;
+	font-size: 15px;
+	padding: 0;
+	margin: 0;
+}
+
+div, p, input, button, form, span, a, ul, li {
+	box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	margin: 0;
+	font-family: 'Ubuntu', sans-serif;
+	font-weight: 900;
+}
+
+p {
+	line-height: 1.65em;
+}
+
+.header-section {
+	background: linear-gradient(to bottom, #77bbff, #499cf1);
+	padding: 50px 0;
+	color: white;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 450px;
+}
+
+.header-content {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 80%;
+	max-width: 1200px;
+}
+
+.header-text {
+	flex: 1;
+	padding-right: 50px;
+}
+
+.header-logo {
+	margin-bottom: 40px;
+	font-size: 18px;
+}
+
+.header-title {
+	font-size: 28px;
+	font-weight: bold;
+	margin-bottom: 20px;
+}
+
+.header-title span {
+	display: block;
+	font-size: 42px;
+	margin-top: 5px;
+}
+
+.header-description {
+	font-size: 14px;
+	line-height: 1.5;
+	margin-bottom: 25px;
+	max-width: 350px;
+}
+
+.cta-button {
+	background-color: #ffd800;
+	color: #000;
+	border: none;
+	padding: 12px 30px;
+	font-size: 14px;
+	font-weight: normal;
+	cursor: pointer;
+}
+
+.header-image {
+	flex: 1;
+	display: flex;
+	justify-content: center;
+}
+
+.header-image img {
+	transform: rotate(10deg);
+	max-width: 250px;
+}
+
+.features-section {
+	padding: 50px 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.section-title {
+	font-size: 24px;
+	font-weight: bold;
+	margin-bottom: 50px;
+	text-align: center;
+}
+
+.features-container {
+	display: flex;
+  justify-content: space-between;
+	width: 80%;
+	max-width: 1200px;
+}
+
+.feature-box {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 30%;
+	text-align: center;
+}
+
+.feature-icon {
+	margin-bottom: 20px;
+	width: 50px;
+	height: 50px;
+}
+
+.feature-title {
+	font-size: 16px;
+	font-weight: bold;
+	margin-bottom: 10px;
+}
+
+.feature-description {
+	font-size: 12px;
+	color: #666;
+	line-height: 1.4;
+}
+
+.contact-section {
+	background-color: #f0f5fb;
+	padding: 50px 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.contact-form {
+	width: 100%;
+	max-width: 400px;
+}
+
+.form-title {
+	font-size: 24px;
+	font-weight: bold;
+	margin-bottom: 30px;
+	text-align: center;
+}
+
+.form-input {
+	width: 100%;
+	padding: 12px;
+	margin-bottom: 15px;
+	border: 2px solid #c0c1c1;
+}
+
+.form-button {
+	width: 100%;
+	background-color: #ffd800;
+	color: #000;
+	border: none;
+	padding: 12px;
+	font-size: 20px;
+	font-weight: normal;
+	cursor: pointer;
+	border: 2px solid #c0c1c1;
+}
+
+.footer {
+  background:
+    linear-gradient(
+      180deg,
+      #1e589a 0%,
+      #2888d6 50%,
+      #227dcb 50%,
+      #71b1e4 100%
+    );
+	color: white;
+	padding: 25px 0;
+	text-align: center;
+	font-size: 14px;
+}
+
+@media screen and (max-width: 992px) {
+  .header-content {
+    width: 90%;
+  }
+  .header-title {
+    font-size: 24px;
+  }
+  .header-title span {
+    font-size: 36px;
+  }
+  .header-image img {
+    max-width: 225px;
+  }
+  .features-container {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    width: 95%;
+  }
+  .header-image, .header-description {
+    display: none;
+  }
+  .header-text {
+    padding-right: 0;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  .header-description {
+    margin: 0 auto 25px;
+  }
+  .header-title {
+    font-size: 22px;
+  }
+  .header-title span {
+    font-size: 32px;
+  }
+  .features-container {
+    flex-direction: column;
+    align-items: center;
+    width: 95%;
+  }
+  .feature-box {
+    width: 90%;
+    margin-bottom: 30px;
+  }
+  .contact-form {
+    width: 90%;
+  }
+  .section-title, .form-title {
+    font-size: 20px;
+  }
+}
+
+.subscription-section {
+  padding: 50px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f0f5fb;
+}
+
+.error-message {
+  display: block;
+  color: #d93025;
+  font-size: 12px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+  min-height: 15px;
+}
+
+.success-message {
+  color: #1e8e3e;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 15px;
+  min-height: 1.2em;
+}
+
+.radio-group {
+  text-align: left;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #333;
+}
+.radio-group p {
+  margin: 0 0 10px 0;
+  font-weight: bold;
+}
+.radio-group label {
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.feature-box.highlighted {
+  border: 3px solid #499cf1;
+  background-color: #f0f5fb;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  cursor: pointer;
+}
+

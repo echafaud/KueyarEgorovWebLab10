@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cool Company</title>
+  <link rel="stylesheet" href="css/main.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+  <body>
+    <section class="header-section">
+      <div class="header-content">
+        <div class="header-text">
+          <div class="header-logo">
+            <img src="img/logo.png" alt="Логотип">
+          </div>
+          <h1 class="header-title">
+            С помощью нас<br>
+            вы сможете создать то, о чем<br>
+            <span>желаете!</span>
+          </h1>
+          <p class="header-description">
+            Наши возможности + опыт позволят Вам достичь огромного успеха. Мы верив в Вас! И знаем это на все 100%, Вас не остановить!
+          </p>
+          <button class="cta-button">Узнать больше...</button>
+        </div>
+        <div class="header-image">
+          <img src="img/header-img.png" alt="Смартфон с приложением">
+        </div>
+      </div>
+    </section>
+    <section class="features-section">
+      <h2 class="section-title">Что Вам необходимо?</h2>
+      <div class="features-container">
+        <div class="feature-box">
+          <img src="img/f3.png" alt="Иконка" class="feature-icon">
+          <h3 class="feature-title">Первый блок</h3>
+          <p class="feature-description">Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div class="feature-box">
+          <img src="img/f4.png" alt="Иконка" class="feature-icon">
+          <h3 class="feature-title">Второй блок</h3>
+          <p class="feature-description">Lorem, ipsum dolor sit amet consectetur adipisicing elit!</p>
+        </div>
+        <div class="feature-box">
+          <img src="img/f5.png" alt="Иконка" class="feature-icon">
+          <h3 class="feature-title">Третий блок</h3>
+          <p class="feature-description">Lorem, ipsum dolor sit amet consectetur adipisicing elit?</p>
+        </div>
+      </div>
+    </section>
+    <section class="subscription-section">
+      <div class="contact-form"> <h2 class="form-title">Форма подписки на рекламную рассылку</h2>
+        <form id="subscription-form">
+          <input type="text" id="sub-name" placeholder="Ваше имя" class="form-input">
+          <span id="name-error" class="error-message"></span>
+          <input type="text" id="sub-email" placeholder="Введите свой E-mail" class="form-input">
+          <span id="email-error" class="error-message"></span>
+          <select id="sub-interest" class="form-input">
+            <option value="">Выберите интересующую тему</option>
+            <option value="tech">Технологии</option>
+            <option value="marketing">Маркетинг</option>
+            <option value="design">Дизайн</option>
+            <option value="other">Другое</option>
+          </select>
+          <span id="interest-error" class="error-message"></span>
+          <div class="radio-group">
+            <p>Как часто присылать новости?</p>
+            <label><input type="radio" name="frequency" value="daily">Ежедневно</label>
+            <label><input type="radio" name="frequency" value="weekly">Еженедельно</label>
+            <label><input type="radio" name="frequency" value="monthly">Ежемесячно</label>
+          </div>
+          <span id="frequency-error" class="error-message"></span>
+          <button type="submit" class="form-button">Подписаться</button>
+        </form>
+        <p id="subscription-success" class="success-message"></p>
+      </div>
+    </section>
+    <section class="contact-section">
+      <div class="contact-form">
+        <h2 class="form-title">Форма заказа обратного звонка</h2>
+        <form>
+          <input type="text" placeholder="Имя" class="form-input" required>
+          <input type="email" placeholder="Введите свой E-mail" class="form-input" required>
+          <input type="tel" placeholder="Телефон" class="form-input" required>
+          <input type="text" placeholder="Какая тема Вас интересует?" class="form-input" required>
+          <button type="submit" class="form-button">Отправить запрос!</button>
+        </form>
+      </div>
+    </section>
+    <footer class="footer">
+      <p>© Все на этом сайте защищено</p>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
